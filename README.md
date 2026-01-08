@@ -6,10 +6,10 @@ Curious of new technologies and IT trends.
 
 Skills:
 - Web Applications, Mobile Apps, Agile Methodologies
-- Cryptography
+- Security, Cryptography
+- Rust, Go, C++, Python, Typescript, Ruby, Java, PHP, HTML, (S)CSS, JavaScript
+- Angular, Svelte, Ruby on Rails, Node.js
 - Linux (Debian, Ubuntu, CentOS), Embedded Linux, Android
-- C++, Python, Ruby, Java, PHP, HTML, (S)CSS, JavaScript, Typescript, Rust, Go
-- Ruby on Rails, Angular, Node.js, CodeIgniter, jQuery, Zend Framework
 - SQL, PostgreSQL, Microsoft SQL Server, MySQL
 - Docker, Kubernetes
  
