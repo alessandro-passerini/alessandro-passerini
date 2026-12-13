@@ -28,7 +28,7 @@ Linux, Docker, Git, CI/CD, REST, WebSocket
 
 ## Work with me
 
-I work through [Xelia](https://www.xelia.it/). Get in touch for a code review, a security audit or a training session.
+I work through [Xelia](https://www.xelia.it/). Get in touch for your new project, a code review, a security audit or a training session.
  
 <!---
 alessandro-passerini/alessandro-passerini is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
