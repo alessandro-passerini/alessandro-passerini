@@ -1,17 +1,32 @@
-Hi, I’m @alessandro-passerini.
+# Hi, I'm Alessandro Passerini
 
-I'm a Software Engineer and senior consultant.
-Involved in Web Solution, Mobile Apps, Security and IoT development.
-Curious of new technologies and IT trends.
+Software engineer and senior consultant focused on **application security** and **secure software development**.
+I design and build **web**, **mobile** and **embedded** solutions, and I help teams review, harden and ship software
+they can trust, including code written with AI assistants.
 
-Skills:
-- Web Applications, Mobile Apps, Agile Methodologies
-- Security, Cryptography
-- Rust, Go, C++, Python, Typescript, Ruby, Java, PHP, HTML, (S)CSS, JavaScript
-- Angular, Svelte, Ruby on Rails, Node.js
-- Linux (Debian, Ubuntu, CentOS), Embedded Linux, Android
-- SQL, PostgreSQL, Microsoft SQL Server, MySQL
-- Docker, Kubernetes
+I'm curious about new technologies and IT trends, and I like to test them in practice before recommending them.
+I also teach, so I explain technical risks in a way that developers and decision makers can both act on.
+
+## What I do
+
+- **Secure Code Review**: manual and tool-assisted review of web, backend and native code (Rust, C/C++)
+- **AI Code Assurance**: security and quality checks on AI-generated code
+- **Application Security Audit**: authentication, sessions, secrets, CI/CD, database and configuration hardening
+- **Compliance Readiness**: technical support for CRA, NIS2 and GDPR requirements (SBOM, logging, encryption,
+  vulnerability handling). Not legal advice.
+- **Applied Cryptography**: review of cryptographic usage, design of libraries and protocols
+- **Training & Workshops**: secure coding, AI-assisted development, cryptography for developers
+
+## Tech
+
+**Core:** Rust, C/C++, TypeScript, Python, Ruby (Rails), Java, Angular, Node.js, PostgreSQL, MySQL,
+Linux, Docker, Git, CI/CD
+
+**Working knowledge:** Go, Svelte, PHP, Kubernetes, Microsoft SQL Server, Embedded Linux, Android
+
+## Work with me
+
+I work through [Xelia](https://www.xelia.it/). Get in touch for a code review, a security audit or a training session.
  
 <!---
 alessandro-passerini/alessandro-passerini is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
