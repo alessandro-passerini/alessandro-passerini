@@ -12,8 +12,9 @@ I also teach, so I explain technical risks in a way that developers and decision
 
 ## What I do
 
+- **Software Development**: design and development of web, mobile and embedded applications.
 - **Secure Code Review**: manual and tool-assisted review of web, backend and native code (Rust, C/C++).
-- **AI Code Assurance**: human-led verification of AI-generated code: security flaws, logic errors, risky dependencies.
+- **AI Code Assurance**: human-led verification of AI-generated code, designs and documentation: security flaws, logic errors, risky dependencies.
 - **Application Security Audit**: auth, sessions, secrets, CI/CD, database and configuration hardening.
 - **Compliance Readiness**: technical support for CRA, NIS2 and GDPR (SBOM, logging, encryption,
   vulnerability handling). Not legal advice.
